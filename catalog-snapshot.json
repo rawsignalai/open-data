@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": "1",
+  "name": "RawSignal catalog snapshot",
+  "publisher": "RawSignal",
+  "homepage": "https://rawsignalai.com",
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-07-29T17:56:12Z",
+  "description": "Public catalog of AI tools and editorial pages reviewed by RawSignal.",
+  "productCount": 70,
+  "pageCount": 74,
+  "products": [
+    {
+      "id": "xavira-ai",
+      "name": "Xavira AI",
+      "slug": "xavira-ai",
+      "website": "https://xavira.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "api18",
+      "name": "Api18.dev",
+      "slug": "api18",
+      "website": "https://api18.dev/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "slug": "replicate",
+      "website": "https://replicate.com/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "fal-ai",
+      "name": "fal.ai",
+      "slug": "fal-ai",
+      "website": "https://fal.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "runware",
+      "name": "Runware",
+      "slug": "runware",
+      "website": "https://runware.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "novita-ai",
+      "name": "Novita AI",
+      "slug": "novita-ai",
+      "website": "https://novita.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "segmind",
+      "name": "Segmind",
+      "slug": "segmind",
+      "website": "https://www.segmind.com/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "onlyfans",
+      "name": "OnlyFans",
+      "slug": "onlyfans",
+      "website": "https://onlyfans.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "infloww",
+      "name": "Infloww",
+      "slug": "infloww",
+      "website": "https://www.infloww.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "supercreator",
+      "name": "Supercreator",
+      "slug": "supercreator",
+      "website": "https://supercreator.app/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "onlymonster",
+      "name": "OnlyMonster",
+      "slug": "onlymonster",
+      "website": "https://onlymonster.ai/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "buddyx",
+      "name": "BuddyX",
+      "slug": "buddyx",
+      "website": "https://buddyx.app/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "famedeck",
+      "name": "Famedeck",
+      "slug": "famedeck",
+      "website": "https://famedeck.app/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "fanvue",
+      "name": "Fanvue",
+      "slug": "fanvue",
+      "website": "https://www.fanvue.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "slug": "buffer",
+      "website": "https://buffer.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "later",
+      "name": "Later",
+      "slug": "later",
+      "website": "https://later.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "planable",
+      "name": "Planable",
+      "slug": "planable",
+      "website": "https://planable.io/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "slug": "openrouter",
+      "website": "https://openrouter.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "slug": "together-ai",
+      "website": "https://www.together.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "slug": "fireworks-ai",
+      "website": "https://fireworks.ai/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "hugging-face-inference",
+      "name": "Hugging Face Inference Providers",
+      "slug": "hugging-face-inference",
+      "website": "https://huggingface.co/docs/inference-providers/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "slug": "deepinfra",
+      "website": "https://deepinfra.com/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "slug": "venice",
+      "website": "https://venice.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "slug": "modal",
+      "website": "https://modal.com/",
+      "categories": [
+        "Developer APIs"
+      ]
+    },
+    {
+      "id": "fanvuecrm",
+      "name": "FanvueCRM",
+      "slug": "fanvuecrm",
+      "website": "https://fanvuecrm.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "fancrm",
+      "name": "Fans-CRM",
+      "slug": "fancrm",
+      "website": "https://fans-crm.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "chatvue",
+      "name": "Chatvue",
+      "slug": "chatvue",
+      "website": "https://chatvue.app/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "creatorapi",
+      "name": "CreatorAPI",
+      "slug": "creatorapi",
+      "website": "https://creator-api.com/",
+      "categories": [
+        "Creator operations"
+      ]
+    },
+    {
+      "id": "novelai",
+      "name": "NovelAI",
+      "slug": "novelai",
+      "website": "https://novelai.net/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "slug": "comfyui",
+      "website": "https://www.comfy.org/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "civitai",
+      "name": "Civitai",
+      "slug": "civitai",
+      "website": "https://civitai.com/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "tensorart",
+      "name": "Tensor.Art",
+      "slug": "tensorart",
+      "website": "https://tensor.art/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "mage-space",
+      "name": "Mage.Space",
+      "slug": "mage-space",
+      "website": "https://www.mage.space/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "seaart",
+      "name": "SeaArt AI",
+      "slug": "seaart",
+      "website": "https://www.seaart.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "leonardo-ai",
+      "name": "Leonardo AI",
+      "slug": "leonardo-ai",
+      "website": "https://leonardo.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "slug": "runway",
+      "website": "https://runwayml.com/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "slug": "pika",
+      "website": "https://pika.art/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "luma",
+      "name": "Luma AI Dream Machine",
+      "slug": "luma",
+      "website": "https://lumalabs.ai/dream-machine",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "kling-ai",
+      "name": "Kling AI",
+      "slug": "kling-ai",
+      "website": "https://klingai.com/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "krea",
+      "name": "Krea",
+      "slug": "krea",
+      "website": "https://www.krea.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "local-stable-diffusion",
+      "name": "Local Stable Diffusion workflow",
+      "slug": "local-stable-diffusion",
+      "website": "https://huggingface.co/docs/diffusers/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "yodayo",
+      "name": "Yodayo",
+      "slug": "yodayo",
+      "website": "https://yodayo.com/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "candy-ai",
+      "name": "Candy AI",
+      "slug": "candy-ai",
+      "website": "https://candy.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "slug": "character-ai",
+      "website": "https://character.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "kindroid",
+      "name": "Kindroid",
+      "slug": "kindroid",
+      "website": "https://kindroid.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "nomi",
+      "name": "Nomi",
+      "slug": "nomi",
+      "website": "https://nomi.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "crushon-ai",
+      "name": "CrushOn AI",
+      "slug": "crushon-ai",
+      "website": "https://crushon.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "rulta",
+      "name": "Rulta",
+      "slug": "rulta",
+      "website": "https://www.rulta.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "ceartas",
+      "name": "Ceartas",
+      "slug": "ceartas",
+      "website": "https://www.ceartas.io",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "branditscan",
+      "name": "BranditScan",
+      "slug": "branditscan",
+      "website": "https://branditscan.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "dmca-com",
+      "name": "DMCA.com",
+      "slug": "dmca-com",
+      "website": "https://www.dmca.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "takedown-piracy",
+      "name": "Takedown Piracy",
+      "slug": "takedown-piracy",
+      "website": "https://takedownpiracy.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "leakcontentremoval",
+      "name": "Leak Content Removal",
+      "slug": "leakcontentremoval",
+      "website": "https://leakcontentremoval.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "copyrighted-com",
+      "name": "Copyrighted.com",
+      "slug": "copyrighted-com",
+      "website": "https://www.copyrighted.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "red-points",
+      "name": "Red Points",
+      "slug": "red-points",
+      "website": "https://www.redpoints.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "fanlock",
+      "name": "Fanlock",
+      "slug": "fanlock",
+      "website": "https://fanlock.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "privly",
+      "name": "Privly",
+      "slug": "privly",
+      "website": "https://www.useprivly.com",
+      "categories": [
+        "Content protection"
+      ]
+    },
+    {
+      "id": "persona",
+      "name": "Persona",
+      "slug": "persona",
+      "website": "https://withpersona.com",
+      "categories": [
+        "Age verification"
+      ]
+    },
+    {
+      "id": "veriff",
+      "name": "Veriff",
+      "slug": "veriff",
+      "website": "https://www.veriff.com",
+      "categories": [
+        "Age verification"
+      ]
+    },
+    {
+      "id": "agechecked",
+      "name": "AgeChecked",
+      "slug": "agechecked",
+      "website": "https://www.agechecked.com",
+      "categories": [
+        "Age verification"
+      ]
+    },
+    {
+      "id": "segpay",
+      "name": "Segpay",
+      "slug": "segpay",
+      "website": "https://segpay.com",
+      "categories": [
+        "Adult payments"
+      ]
+    },
+    {
+      "id": "ccbill",
+      "name": "CCBill",
+      "slug": "ccbill",
+      "website": "https://ccbill.com",
+      "categories": [
+        "Adult payments"
+      ]
+    },
+    {
+      "id": "verotel",
+      "name": "Verotel",
+      "slug": "verotel",
+      "website": "https://www.verotel.com",
+      "categories": [
+        "Adult payments"
+      ]
+    },
+    {
+      "id": "the-onlyfans-agency",
+      "name": "The OnlyFans Agency",
+      "slug": "the-onlyfans-agency",
+      "website": "https://www.the-onlyfans-agency.com",
+      "categories": [
+        "Creator agencies"
+      ]
+    },
+    {
+      "id": "nest-talent",
+      "name": "Nest Talent",
+      "slug": "nest-talent",
+      "website": "https://www.nesttalent.com",
+      "categories": [
+        "Creator agencies"
+      ]
+    },
+    {
+      "id": "onlyx-agency",
+      "name": "OnlyX Agency",
+      "slug": "onlyx-agency",
+      "website": "https://onlyxagency.com",
+      "categories": [
+        "Creator agencies"
+      ]
+    },
+    {
+      "id": "apex-management",
+      "name": "Apex Management",
+      "slug": "apex-management",
+      "website": "https://apexmanagement.org",
+      "categories": [
+        "Creator agencies"
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "slug": "ollama",
+      "website": "https://ollama.com/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "slug": "lm-studio",
+      "website": "https://lmstudio.ai/",
+      "categories": [
+        "Consumer AI"
+      ]
+    },
+    {
+      "id": "cloudflare-workers",
+      "name": "Cloudflare Workers",
+      "slug": "cloudflare-workers",
+      "website": "https://workers.cloudflare.com/",
+      "categories": [
+        "Developer APIs"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "title": "Evidence-Led AI and Creator-Tool Comparisons",
+      "url": "https://rawsignalai.com/",
+      "type": "hub",
+      "publishedAt": "2025-09-16",
+      "productIds": []
+    },
+    {
+      "id": "hub-consumer",
+      "title": "Consumer AI for Adults: Jobs, Privacy, Evidence",
+      "url": "https://rawsignalai.com/consumer-ai/",
+      "type": "hub",
+      "publishedAt": "2025-12-03",
+      "productIds": []
+    },
+    {
+      "id": "consumer-generative-media",
+      "title": "Uncensored AI Image and Video Tools",
+      "url": "https://rawsignalai.com/consumer-ai/generative-media/",
+      "type": "hub",
+      "publishedAt": "2025-12-11",
+      "productIds": []
+    },
+    {
+      "id": "consumer-private-local",
+      "title": "Private and Local Uncensored AI",
+      "url": "https://rawsignalai.com/consumer-ai/private-local/",
+      "type": "hub",
+      "publishedAt": "2025-12-19",
+      "productIds": []
+    },
+    {
+      "id": "consumer-video-benchmark",
+      "title": "5 Best Uncensored AI Video Generators (2026)",
+      "url": "https://rawsignalai.com/consumer-ai/generative-media/best-uncensored-ai-video-generators/",
+      "type": "best-of",
+      "publishedAt": "2026-01-09",
+      "productIds": [
+        "pika",
+        "runway",
+        "luma",
+        "kling-ai",
+        "fal-ai"
+      ]
+    },
+    {
+      "id": "consumer-image-benchmark",
+      "title": "5 Best Uncensored AI Image Generators (2026)",
+      "url": "https://rawsignalai.com/consumer-ai/generative-media/best-uncensored-ai-image-generators/",
+      "type": "best-of",
+      "publishedAt": "2026-01-05",
+      "productIds": [
+        "novelai",
+        "yodayo",
+        "civitai",
+        "mage-space",
+        "pika"
+      ]
+    },
+    {
+      "id": "hub-creator-operations",
+      "title": "Creator Operations Tools: A Trust-First Guide",
+      "url": "https://rawsignalai.com/creator-tools/",
+      "type": "hub",
+      "publishedAt": "2026-01-22",
+      "productIds": []
+    },
+    {
+      "id": "onlyfans-tools",
+      "title": "OnlyFans Creator Tools Guide",
+      "url": "https://rawsignalai.com/creator-tools/onlyfans/",
+      "type": "hub",
+      "publishedAt": "2026-01-28",
+      "productIds": []
+    },
+    {
+      "id": "onlyfans-crm",
+      "title": "Best OnlyFans CRM Software",
+      "url": "https://rawsignalai.com/creator-tools/onlyfans/best-crm-software/",
+      "type": "explainer",
+      "publishedAt": "2026-02-09",
+      "productIds": [
+        "infloww",
+        "supercreator",
+        "onlymonster",
+        "buddyx",
+        "famedeck",
+        "fanvuecrm",
+        "chatvue"
+      ]
+    },
+    {
+      "id": "onlyfans-messaging",
+      "title": "OnlyFans Chatbots: Human Approval First",
+      "url": "https://rawsignalai.com/creator-tools/onlyfans/chatbot-messaging-tools/",
+      "type": "explainer",
+      "publishedAt": "2026-02-12",
+      "productIds": [
+        "supercreator",
+        "chatvue",
+        "famedeck",
+        "creatorapi",
+        "infloww",
+        "onlymonster",
+        "fanvue",
+        "onlyfans"
+      ]
+    },
+    {
+      "id": "onlyfans-scheduling",
+      "title": "OnlyFans Scheduling and Content Calendars",
+      "url": "https://rawsignalai.com/creator-tools/onlyfans/scheduling-content-calendar/",
+      "type": "explainer",
+      "publishedAt": "2026-02-17",
+      "productIds": [
+        "famedeck",
+        "infloww",
+        "onlymonster"
+      ]
+    },
+    {
+      "id": "fanvue-tools",
+      "title": "Fanvue Apps, API, and Integrations",
+      "url": "https://rawsignalai.com/creator-tools/fanvue/apps-api-integrations/",
+      "type": "explainer",
+      "publishedAt": "2026-02-03",
+      "productIds": []
+    },
+    {
+      "id": "hub-developer-api",
+      "title": "Lawful-Adult AI APIs: Developer Decision Guide",
+      "url": "https://rawsignalai.com/developer-apis/",
+      "type": "hub",
+      "publishedAt": "2026-02-26",
+      "productIds": []
+    },
+    {
+      "id": "api-generative-media",
+      "title": "Generative Media APIs: Image, Video, Voice",
+      "url": "https://rawsignalai.com/developer-apis/generative-media/",
+      "type": "hub",
+      "publishedAt": "2026-03-03",
+      "productIds": []
+    },
+    {
+      "id": "api-image-benchmark",
+      "title": "5 Best NSFW Image-Generation APIs (2026)",
+      "url": "https://rawsignalai.com/developer-apis/generative-media/best-nsfw-image-generation-apis/",
+      "type": "benchmark",
+      "publishedAt": "2026-03-10",
+      "productIds": [
+        "fal-ai",
+        "replicate",
+        "novita-ai",
+        "seaart",
+        "tensorart"
+      ]
+    },
+    {
+      "id": "api-language-models",
+      "title": "Uncensored Language-Model APIs",
+      "url": "https://rawsignalai.com/developer-apis/language-models/",
+      "type": "hub",
+      "publishedAt": "2026-03-06",
+      "productIds": []
+    },
+    {
+      "id": "api-llm-benchmark",
+      "title": "5 Best Uncensored OpenAI-Compatible APIs (2026)",
+      "url": "https://rawsignalai.com/developer-apis/language-models/best-uncensored-openai-compatible-apis/",
+      "type": "benchmark",
+      "publishedAt": "2026-03-18",
+      "productIds": [
+        "openrouter",
+        "fireworks-ai",
+        "deepinfra",
+        "venice",
+        "together-ai"
+      ]
+    },
+    {
+      "id": "api-comfyui-benchmark",
+      "title": "Best Serverless ComfyUI Hosts (2026)",
+      "url": "https://rawsignalai.com/developer-apis/generative-media/serverless-comfyui-apis/",
+      "type": "benchmark",
+      "publishedAt": "2026-03-13",
+      "productIds": [
+        "comfyui",
+        "modal",
+        "fal-ai",
+        "replicate",
+        "tensorart",
+        "seaart"
+      ]
+    },
+    {
+      "id": "hub-agent-infrastructure",
+      "title": "Creator AI Agents: Approval and Observability",
+      "url": "https://rawsignalai.com/creator-agents/",
+      "type": "hub",
+      "publishedAt": "2026-03-23",
+      "productIds": []
+    },
+    {
+      "id": "methodology",
+      "title": "How RawSignal Researches and Tests AI Tools",
+      "url": "https://rawsignalai.com/methodology/",
+      "type": "methodology",
+      "publishedAt": "2025-10-24",
+      "productIds": []
+    },
+    {
+      "id": "data-library",
+      "title": "Data Library: Protocols, Results, Changelogs",
+      "url": "https://rawsignalai.com/data/",
+      "type": "dataset",
+      "publishedAt": "2025-11-25",
+      "productIds": []
+    },
+    {
+      "id": "editorial-policy",
+      "title": "Editorial Policy",
+      "url": "https://rawsignalai.com/editorial-policy/",
+      "type": "trust",
+      "publishedAt": "2025-10-08",
+      "productIds": []
+    },
+    {
+      "id": "disclosures",
+      "title": "Disclosures and Commercial Independence",
+      "url": "https://rawsignalai.com/disclosures/",
+      "type": "trust",
+      "publishedAt": "2025-11-06",
+      "productIds": []
+    },
+    {
+      "id": "corrections",
+      "title": "RawSignal Corrections and Research Changes",
+      "url": "https://rawsignalai.com/corrections/",
+      "type": "corrections",
+      "publishedAt": "2025-11-17",
+      "productIds": []
+    },
+    {
+      "id": "consumer-companions",
+      "title": "AI Companions and Chatbots for Adults",
+      "url": "https://rawsignalai.com/consumer-ai/companions/",
+      "type": "hub",
+      "publishedAt": "2025-12-29",
+      "productIds": [
+        "kindroid",
+        "nomi",
+        "crushon-ai",
+        "candy-ai",
+        "character-ai"
+      ]
+    },
+    {
+      "id": "consumer-companions-benchmark",
+      "title": "Best Uncensored AI Companions (2026)",
+      "url": "https://rawsignalai.com/consumer-ai/companions/best-uncensored-ai-companions/",
+      "type": "explainer",
+      "publishedAt": "2026-01-16",
+      "productIds": [
+        "kindroid",
+        "nomi",
+        "crushon-ai",
+        "candy-ai",
+        "character-ai"
+      ]
+    },
+    {
+      "id": "onlyfans-crm-alternatives",
+      "title": "Infloww Alternatives for OnlyFans CRM",
+      "url": "https://rawsignalai.com/creator-tools/onlyfans/infloww-alternatives/",
+      "type": "explainer",
+      "publishedAt": "2026-02-23",
+      "productIds": [
+        "infloww",
+        "supercreator",
+        "onlymonster",
+        "buddyx",
+        "famedeck"
+      ]
+    },
+    {
+      "id": "creator-agents-controls",
+      "title": "Creator Agent Approval Checklist",
+      "url": "https://rawsignalai.com/creator-agents/approval-observability-checklist/",
+      "type": "explainer",
+      "publishedAt": "2026-03-25",
+      "productIds": []
+    },
+    {
+      "id": "creator-agents-integration-paths",
+      "title": "Creator-Agent Integration Path Decision",
+      "url": "https://rawsignalai.com/creator-agents/integration-path-decision/",
+      "type": "explainer",
+      "publishedAt": "2026-03-30",
+      "productIds": []
+    },
+    {
+      "id": "dir-index",
+      "title": "Every Verified Adult AI & Creator Tool (2026)",
+      "url": "https://rawsignalai.com/directory/",
+      "type": "directory",
+      "publishedAt": "2026-04-02",
+      "productIds": [
+        "api18",
+        "buddyx",
+        "buffer",
+        "candy-ai",
+        "character-ai",
+        "chatvue",
+        "comfyui",
+        "creatorapi",
+        "crushon-ai",
+        "deepinfra",
+        "fal-ai",
+        "famedeck",
+        "fancrm",
+        "fanvue",
+        "fanvuecrm",
+        "fireworks-ai",
+        "hugging-face-inference",
+        "infloww",
+        "kindroid",
+        "later",
+        "modal",
+        "nomi",
+        "novelai",
+        "novita-ai",
+        "onlyfans",
+        "onlymonster",
+        "openrouter",
+        "planable",
+        "replicate",
+        "runware",
+        "segmind",
+        "supercreator",
+        "together-ai",
+        "venice",
+        "xavira-ai"
+      ]
+    },
+    {
+      "id": "dir-agent-infrastructure",
+      "title": "AI Agent Frameworks & Automation Tools (2026)",
+      "url": "https://rawsignalai.com/directory/agent-infrastructure/",
+      "type": "directory",
+      "publishedAt": "2026-04-09",
+      "productIds": []
+    },
+    {
+      "id": "dir-consumer-ai",
+      "title": "NSFW & Uncensored AI Apps: Every Verified Tool (2026)",
+      "url": "https://rawsignalai.com/directory/consumer-ai/",
+      "type": "directory",
+      "publishedAt": "2026-04-06",
+      "productIds": [
+        "candy-ai",
+        "character-ai",
+        "comfyui",
+        "crushon-ai",
+        "kindroid",
+        "nomi",
+        "novelai",
+        "venice"
+      ]
+    },
+    {
+      "id": "dir-creator-operations",
+      "title": "Adult Creator Tools: CRM, Scheduling & Analytics (2026)",
+      "url": "https://rawsignalai.com/directory/creator-operations/",
+      "type": "directory",
+      "publishedAt": "2026-04-13",
+      "productIds": [
+        "buddyx",
+        "buffer",
+        "chatvue",
+        "creatorapi",
+        "famedeck",
+        "fancrm",
+        "fanvue",
+        "fanvuecrm",
+        "infloww",
+        "later",
+        "onlyfans",
+        "onlymonster",
+        "planable",
+        "supercreator"
+      ]
+    },
+    {
+      "id": "dir-developer-apis",
+      "title": "Uncensored AI APIs & Inference Platforms (2026)",
+      "url": "https://rawsignalai.com/directory/developer-apis/",
+      "type": "directory",
+      "publishedAt": "2026-04-16",
+      "productIds": [
+        "api18",
+        "deepinfra",
+        "fal-ai",
+        "fireworks-ai",
+        "hugging-face-inference",
+        "modal",
+        "novita-ai",
+        "openrouter",
+        "replicate",
+        "runware",
+        "segmind",
+        "together-ai",
+        "xavira-ai"
+      ]
+    },
+    {
+      "id": "hub-content-protection",
+      "title": "Content protection",
+      "url": "https://rawsignalai.com/content-protection/",
+      "type": "hub",
+      "publishedAt": "2026-05-08",
+      "productIds": []
+    },
+    {
+      "id": "hub-age-verification",
+      "title": "Age verification providers",
+      "url": "https://rawsignalai.com/age-verification/",
+      "type": "hub",
+      "publishedAt": "2026-04-20",
+      "productIds": []
+    },
+    {
+      "id": "hub-payments",
+      "title": "Adult payment providers",
+      "url": "https://rawsignalai.com/payments/",
+      "type": "hub",
+      "publishedAt": "2026-07-16",
+      "productIds": []
+    },
+    {
+      "id": "hub-creator-agencies",
+      "title": "Creator agency services",
+      "url": "https://rawsignalai.com/creator-agencies/",
+      "type": "hub",
+      "publishedAt": "2026-07-03",
+      "productIds": []
+    },
+    {
+      "id": "biz-seed-age-verification-profile-persona",
+      "title": "Persona: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/age-verification/providers/persona/",
+      "type": "explainer",
+      "publishedAt": "2026-05-04",
+      "productIds": [
+        "persona"
+      ]
+    },
+    {
+      "id": "biz-seed-age-verification-profile-veriff",
+      "title": "Veriff: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/age-verification/providers/veriff/",
+      "type": "explainer",
+      "publishedAt": "2026-05-06",
+      "productIds": [
+        "veriff"
+      ]
+    },
+    {
+      "id": "biz-seed-age-verification-profile-agechecked",
+      "title": "AgeChecked: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/age-verification/providers/agechecked/",
+      "type": "explainer",
+      "publishedAt": "2026-04-29",
+      "productIds": [
+        "agechecked"
+      ]
+    },
+    {
+      "id": "biz-seed-age-verification-comparison",
+      "title": "age verification provider comparison: documented differences",
+      "url": "https://rawsignalai.com/age-verification/provider-comparison/",
+      "type": "explainer",
+      "publishedAt": "2026-04-27",
+      "productIds": [
+        "persona",
+        "veriff",
+        "agechecked"
+      ]
+    },
+    {
+      "id": "biz-seed-age-verification-guide",
+      "title": "How to evaluate age verification providers",
+      "url": "https://rawsignalai.com/age-verification/buying-guide/",
+      "type": "explainer",
+      "publishedAt": "2026-04-22",
+      "productIds": [
+        "persona",
+        "veriff",
+        "agechecked"
+      ]
+    },
+    {
+      "id": "biz-seed-payments-profile-segpay",
+      "title": "Segpay: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/payments/providers/segpay/",
+      "type": "explainer",
+      "publishedAt": "2026-07-24",
+      "productIds": [
+        "segpay"
+      ]
+    },
+    {
+      "id": "biz-seed-payments-profile-ccbill",
+      "title": "CCBill: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/payments/providers/ccbill/",
+      "type": "explainer",
+      "publishedAt": "2026-07-23",
+      "productIds": [
+        "ccbill"
+      ]
+    },
+    {
+      "id": "biz-seed-payments-profile-verotel",
+      "title": "Verotel: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/payments/providers/verotel/",
+      "type": "explainer",
+      "publishedAt": "2026-07-28",
+      "productIds": [
+        "verotel"
+      ]
+    },
+    {
+      "id": "biz-seed-payments-comparison",
+      "title": "payments provider comparison: documented differences",
+      "url": "https://rawsignalai.com/payments/provider-comparison/",
+      "type": "explainer",
+      "publishedAt": "2026-07-21",
+      "productIds": [
+        "segpay",
+        "ccbill",
+        "verotel"
+      ]
+    },
+    {
+      "id": "biz-seed-payments-guide",
+      "title": "How to evaluate payments providers",
+      "url": "https://rawsignalai.com/payments/buying-guide/",
+      "type": "explainer",
+      "publishedAt": "2026-07-20",
+      "productIds": [
+        "segpay",
+        "ccbill",
+        "verotel"
+      ]
+    },
+    {
+      "id": "biz-seed-creator-agencies-profile-the-onlyfans-agency",
+      "title": "The OnlyFans Agency: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/creator-agencies/providers/the-onlyfans-agency/",
+      "type": "explainer",
+      "publishedAt": "2026-07-15",
+      "productIds": [
+        "the-onlyfans-agency"
+      ]
+    },
+    {
+      "id": "biz-seed-creator-agencies-profile-nest-talent",
+      "title": "Nest Talent: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/creator-agencies/providers/nest-talent/",
+      "type": "explainer",
+      "publishedAt": "2026-07-09",
+      "productIds": [
+        "nest-talent"
+      ]
+    },
+    {
+      "id": "biz-seed-creator-agencies-profile-onlyx-agency",
+      "title": "OnlyX Agency: documented services, pricing, and questions",
+      "url": "https://rawsignalai.com/creator-agencies/providers/onlyx-agency/",
+      "type": "explainer",
+      "publishedAt": "2026-07-13",
+      "productIds": [
+        "onlyx-agency"
+      ]
+    },
+    {
+      "id": "biz-seed-creator-agencies-comparison",
+      "title": "creator agencies provider comparison: documented differences",
+      "url": "https://rawsignalai.com/creator-agencies/provider-comparison/",
+      "type": "explainer",
+      "publishedAt": "2026-07-08",
+      "productIds": [
+        "the-onlyfans-agency",
+        "nest-talent",
+        "onlyx-agency"
+      ]
+    },
+    {
+      "id": "biz-seed-creator-agencies-guide",
+      "title": "How to evaluate creator agencies providers",
+      "url": "https://rawsignalai.com/creator-agencies/buying-guide/",
+      "type": "explainer",
+      "publishedAt": "2026-07-06",
+      "productIds": [
+        "the-onlyfans-agency",
+        "nest-talent",
+        "onlyx-agency",
+        "apex-management"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-rulta",
+      "title": "Rulta content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/rulta/",
+      "type": "explainer",
+      "publishedAt": "2026-06-30",
+      "productIds": [
+        "rulta"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-ceartas",
+      "title": "Ceartas content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/ceartas/",
+      "type": "explainer",
+      "publishedAt": "2026-06-11",
+      "productIds": [
+        "ceartas"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-branditscan",
+      "title": "BranditScan content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/branditscan/",
+      "type": "explainer",
+      "publishedAt": "2026-06-09",
+      "productIds": [
+        "branditscan"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-dmca-com",
+      "title": "DMCA.com content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/dmca-com/",
+      "type": "explainer",
+      "publishedAt": "2026-06-16",
+      "productIds": [
+        "dmca-com"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-takedown-piracy",
+      "title": "Takedown Piracy content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/takedown-piracy/",
+      "type": "explainer",
+      "publishedAt": "2026-07-01",
+      "productIds": [
+        "takedown-piracy"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-leakcontentremoval",
+      "title": "Leak Content Removal content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/leakcontentremoval/",
+      "type": "explainer",
+      "publishedAt": "2026-06-22",
+      "productIds": [
+        "leakcontentremoval"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-copyrighted-com",
+      "title": "Copyrighted.com content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/copyrighted-com/",
+      "type": "explainer",
+      "publishedAt": "2026-06-15",
+      "productIds": [
+        "copyrighted-com"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-red-points",
+      "title": "Red Points content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/red-points/",
+      "type": "explainer",
+      "publishedAt": "2026-06-26",
+      "productIds": [
+        "red-points"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-fanlock",
+      "title": "Fanlock content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/fanlock/",
+      "type": "explainer",
+      "publishedAt": "2026-06-18",
+      "productIds": [
+        "fanlock"
+      ]
+    },
+    {
+      "id": "biz-cp-profile-privly",
+      "title": "Privly content protection: plans, coverage, and limits",
+      "url": "https://rawsignalai.com/content-protection/providers/privly/",
+      "type": "explainer",
+      "publishedAt": "2026-06-24",
+      "productIds": [
+        "privly"
+      ]
+    },
+    {
+      "id": "biz-cp-compare-rulta-ceartas",
+      "title": "Rulta vs Ceartas: documented content-protection differences",
+      "url": "https://rawsignalai.com/content-protection/compare/rulta-vs-ceartas/",
+      "type": "explainer",
+      "publishedAt": "2026-06-03",
+      "productIds": [
+        "rulta",
+        "ceartas"
+      ]
+    },
+    {
+      "id": "biz-cp-compare-branditscan-fanlock",
+      "title": "BranditScan vs Fanlock: documented content-protection differences",
+      "url": "https://rawsignalai.com/content-protection/compare/branditscan-vs-fanlock/",
+      "type": "explainer",
+      "publishedAt": "2026-05-26",
+      "productIds": [
+        "branditscan",
+        "fanlock"
+      ]
+    },
+    {
+      "id": "biz-cp-compare-privly-branditscan",
+      "title": "Privly vs BranditScan: documented content-protection differences",
+      "url": "https://rawsignalai.com/content-protection/compare/privly-vs-branditscan/",
+      "type": "explainer",
+      "publishedAt": "2026-06-01",
+      "productIds": [
+        "privly",
+        "branditscan"
+      ]
+    },
+    {
+      "id": "biz-cp-compare-copyrighted-com-dmca-com",
+      "title": "Copyrighted.com vs DMCA.com: documented content-protection differences",
+      "url": "https://rawsignalai.com/content-protection/compare/copyrighted-com-vs-dmca-com/",
+      "type": "explainer",
+      "publishedAt": "2026-05-28",
+      "productIds": [
+        "copyrighted-com",
+        "dmca-com"
+      ]
+    },
+    {
+      "id": "biz-cp-compare-takedown-piracy-red-points",
+      "title": "Takedown Piracy vs Red Points: documented content-protection differences",
+      "url": "https://rawsignalai.com/content-protection/compare/takedown-piracy-vs-red-points/",
+      "type": "explainer",
+      "publishedAt": "2026-06-05",
+      "productIds": [
+        "takedown-piracy",
+        "red-points"
+      ]
+    },
+    {
+      "id": "biz-cp-guide-best-services",
+      "title": "How to compare content-protection services",
+      "url": "https://rawsignalai.com/content-protection/best-services/",
+      "type": "explainer",
+      "publishedAt": "2026-05-12",
+      "productIds": [
+        "rulta",
+        "ceartas",
+        "branditscan",
+        "dmca-com",
+        "takedown-piracy",
+        "leakcontentremoval",
+        "copyrighted-com",
+        "red-points",
+        "fanlock",
+        "privly"
+      ]
+    },
+    {
+      "id": "biz-cp-guide-pricing",
+      "title": "Content-protection pricing: current public plans and quote models",
+      "url": "https://rawsignalai.com/content-protection/pricing/",
+      "type": "explainer",
+      "publishedAt": "2026-05-20",
+      "productIds": [
+        "rulta",
+        "ceartas",
+        "branditscan",
+        "dmca-com",
+        "takedown-piracy",
+        "leakcontentremoval",
+        "copyrighted-com",
+        "red-points",
+        "fanlock",
+        "privly"
+      ]
+    },
+    {
+      "id": "biz-cp-guide-removal",
+      "title": "Source removal, search delisting, and monitoring are different jobs",
+      "url": "https://rawsignalai.com/content-protection/removal-options/",
+      "type": "explainer",
+      "publishedAt": "2026-05-22",
+      "productIds": [
+        "rulta",
+        "ceartas",
+        "branditscan",
+        "dmca-com",
+        "takedown-piracy",
+        "leakcontentremoval",
+        "copyrighted-com",
+        "red-points",
+        "fanlock",
+        "privly"
+      ]
+    },
+    {
+      "id": "biz-cp-guide-onlyfans",
+      "title": "Choosing an OnlyFans leak-removal service without guessing",
+      "url": "https://rawsignalai.com/content-protection/onlyfans-leak-removal/",
+      "type": "explainer",
+      "publishedAt": "2026-05-18",
+      "productIds": [
+        "rulta",
+        "ceartas",
+        "branditscan",
+        "dmca-com",
+        "takedown-piracy",
+        "leakcontentremoval",
+        "fanlock",
+        "privly"
+      ]
+    },
+    {
+      "id": "biz-cp-guide-method",
+      "title": "RawSignal content-protection evaluation method",
+      "url": "https://rawsignalai.com/content-protection/evaluation-method/",
+      "type": "explainer",
+      "publishedAt": "2026-05-14",
+      "productIds": [
+        "rulta",
+        "ceartas",
+        "branditscan",
+        "dmca-com",
+        "takedown-piracy",
+        "leakcontentremoval",
+        "copyrighted-com",
+        "red-points",
+        "fanlock",
+        "privly"
+      ]
+    },
+    {
+      "id": "howto-openai-compatible-endpoint",
+      "title": "How to Point an OpenAI SDK at a Compatible Endpoint",
+      "url": "https://rawsignalai.com/developer-apis/language-models/how-to-switch-to-openai-compatible-endpoint/",
+      "type": "how-to",
+      "publishedAt": "2026-07-28",
+      "productIds": [
+        "openrouter",
+        "deepinfra",
+        "venice"
+      ]
+    }
+  ]
+}
